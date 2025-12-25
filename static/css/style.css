@@ -1,0 +1,45 @@
+body {
+    background: #111;
+    color: white;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.piano {
+    position: relative;
+    width: 420px;
+    height: 200px;
+    margin: 40px auto;
+}
+
+.key {
+    user-select: none;
+    cursor: pointer;
+    text-align: center;
+    line-height: 180px;
+    font-weight: bold;
+}
+
+.white {
+    width: 60px;
+    height: 200px;
+    background: white;
+    color: black;
+    border: 1px solid #000;
+    display: inline-block;
+}
+
+.black {
+    position: absolute;
+    width: 40px;
+    height: 120px;
+    background: black;
+    color: white;
+    top: 0;
+    z-index: 2;
+    line-height: 110px;
+}
+
+.key.active {
+    background: #ff7675 !important;
+}
