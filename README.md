@@ -45,8 +45,7 @@ project-folder/
 │       ├── F.mp3
 │       ├── G.mp3
 │       ├── A.mp3
-│       ├── B.mp3
-│       └── (other sharp notes)
+│-------├── B.mp3
 
 ---
 
@@ -99,11 +98,6 @@ U → A#
 
 ---
 
-## 📸 Preview
-
-(Add a screenshot or GIF of your project here)
-
----
 
 ## 🎯 How It Works
 
